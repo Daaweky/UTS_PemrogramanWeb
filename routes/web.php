@@ -16,3 +16,15 @@ Route::post('/hubungi-kami', [HubungiController::class, 'kirim'])->name('hubungi
 Route::get('/artikel/tips-kuliah-luar-negeri', function () {
     return view('artikel.detail-tips'); // ganti dengan nama file view detail kamu
 })->name('artikel.detail');
+
+use App\Http\Controllers\FrameController;
+
+Route::get('/frame', [FrameController::class, 'index']);
+
+Route::get('/', function () {
+    return view('home');
+})->name('page1');
+
+Route::get('/page2', function () {
+    return view('page2');
+})->name('page2');
